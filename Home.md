@@ -20,5 +20,4 @@ NOTE: The Project does not support Screen Rotation, thus in order to display the
   3. Rotate Image 2 times clockwise.
 
 OUTPUT:
-
-![](https://github.com/devashishlahariya9/STM32F4-SDCARD-BMP-IMAGE-VIEWER/blob/main/OUTPUT_IMAGE.jpeg)
+![Output](https://github.com/devashishlahariya9/STM32F4-SDCARD-BMP-IMAGE-VIEWER/blob/main/OUTPUT_IMAGE.jpeg)
